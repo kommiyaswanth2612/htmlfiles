@@ -1,0 +1,632 @@
+HTML :
+        A language used to create static , non-responsive Web-pages.
+CSS:
+        Used to place the HTML elements in a wepage by using different kinds of properties like flex and Grid.
+
+Java Script:
+          A language is used to create Dynamic and responsive web pages.
+1)How to save the JS files:
+        to save JS files, we use the. js extension
+           Ex) gopi.js, yaswanth.js.....
+2)where we can write the js code:
+        1)we used to js code in VS code editor or Nodejs
+*if you want to run any js program must install nodejs into your system.*
+3)to check the output of js program we use either Browser or console or nodejs
+4)How js embeeded in HTML:
+      we can write js code in 2 ways:
+         1)js code inside HTML program by using the <script></script> Tag.
+         2)Create a js file externally and import that into html file by using <script src=external.js></script>
+
+How to Read and Print data in Java script:
+---------------------------------------------------------------------------------
+Document.write()
+
+Document.writeln()
+
+Above to functions are used to print the content.
+
+input function:prompt();..is used to read the content
+-----------------------------------------------------------------------------------
+
+Variable: Named memory location.
+
+Datatype: used to identify the type of data.
+----------------------------------------------------
+what is the difference between
+                var, let and const
+above 3 are the keywords used to allocate memory to the variables.
+
+older js version are used var and const
+
+latest js version are used let and console
+--------------------------------------------------
+Why we are using const:
+         const pi = 3.14;
+                 pi=pi+1;//its not accepted.
+         clg(pi);
+--------------------------------------------------
+var x=10;
+       var x=29;...........Accepted
+
+document.write(a);
+--------------------------------------------------
+let x=10;
+      x=20;
+document.write(x);
+--------------------------------------------------------------------------
+
+DOM............Document object model
+
+Array, Object, Arrayofobject.
+
+Event handling in JS
+
+Promise, Async, Await()
+
+Login and registration page validations
+--------------------------------------------------------------------------
+int a=10;
+
+print typeof a;
+--------------------------------------------------------------------------
+a=10;
+typeof a......integer
+
+a="amma";
+a="1";
+a=0;
+-----------------------------------------------------------------------
+inc:2 types: Pre and Post:
+
+Pre:inc/assign
+
+Post:asign/increment;
+
+x=10;
+
+y=x++;
+
+---------------------------------------------------------------------------
+ifx=10;
+y=x++ + ++x;
+----------------------------------
+5= 0101
+
+2= 0010
+-----------
+5 and 2   0 0 0 0.......0
+5 or 2 is 7
+5 xor 2 is 7
+
+~7
+
+-(7+1)...-8;
+-----------------------------------------
+a=5;
+
+let b=a<<2;
+left shift is padding
+Right shift is truncate
+2= 0000 0010
+   0 0 0 0   1000
+5<<2 is 20;
+
+20>>2 is 5
+===========================================
+05-12-2026:
+
+Array
+Object
+Arrayofobject
+arrow function in js
+
+map()
+filter()
+reduce()
+
+User login validations
+
+what is row span and column span in a table?
+================================================================================
+Array in js:
+
+let x=[10,20,30,40];......number array
+
+console.log(x);
+console.log(x[0]);....is 10
+console.log(x[0:2]);....10,20
+
+let names=["gopi","lasya","Sandeep"];...............string array
+console.log(names);
+================================================================================
+object in js:
+
+object is a collection of key value pairs:
+let x={"age":20,"name":"gopi"};
+
+here age is key
+               keys never be updated(immutable)
+and 20 is the value
+               whereas values are mutable
+--------------------------------------------------------------------------------
+
+Arrayofobjects:
+
+its a collection of objects.
+
+to extract the values from every object we are using 2 functions
+
+1.arrow(=>)
+2.foreach();
+------------------------------
+
+function add(a,b){
+return a+b;
+}
+void main(){
+add(10,5);
+}
+------------------------------------
+const add=>(a,b){
+return a+b;
+}
+====================================
+
+let x=[];.........its an array
+let y={};.........its an object
+
+let z=[{},{},{}];.....its an arrayofobjects.
+
+let z=[{age:30,name:"gopi"},
+        {age:31,name:"gopi"},
+        {age:32,name:"gopi"}];
+=========================================================
+
+let x=[10,20,30,40];
+
+for every element in array add 2;
+array.map(x+2)
+
+let x=[12,22,32,42];....its a map
+
+array.filter(x>30)
+
+add all elements in x array and print the sum:
+
+x=100;
+=========================================================
+
+Example for rowspan and columnspan:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for rowspan column spans</h1>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>age</th>
+            <th>city</th>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td rowspan="2">30</td>
+            <td>New York</td>
+        </tr>
+        <tr>
+            <td>Jane</td>
+ 
+            <td>Los Angeles</td>
+        </tr>
+    </table>
+</body>
+</html>
+============================================================
+
+Example for Arrowfunction in js:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for arrowfunction in JavaScript</h1>
+    <script>
+        const add = (a, b) => a + b;
+        document.write("Sum: ", add(5, 3), "<br>");
+ 
+    </script>
+</body>
+</html>
+=============================================================
+
+Example for map, reduce and filter in JavaScript:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for map, reduce and filter in JavaScript:</h1>
+    <script>
+        const numbers = [1, 2, 3, 4, 5];
+
+        //Using map to create a new array with each number squared
+        const squaredNumbers = numbers.map(num => num * num);
+        console.log(squaredNumbers);
+
+        //Using filter to create a new array with nly even numbers
+        const evenNumbers = numbers.filter(num => num % 2 === 0);
+        console.log(evenNumbers);
+
+        //Using reduce to calculate the sum of all numbers
+        const sum = numbers.reduce((accumulator, currentValue) => accumulator + currentValue);
+        console.log(Sumofnumbers);
+
+ 
+    </script>
+</body>
+</html>
+======================================================================================================
+
+Example for Arrayofobjects in html:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Arrayofobjects in html</h1>
+    <script>
+        let people = [
+            { name: "John", age: 30, city: "New York"},
+            { name: "Jane", age: 25, city: "Los Angeles"},
+            { name: "Mike", age: 35, city: "Chicago"}
+        ];
+ 
+    </script>
+</body>
+</html>
+=======================================================================================================
+
+1.User Registration or login validation
+2.DOM:Document object model
+
+Dom is a layout which is used to align the html elements in sequence order and dom used to manipulate the HTML elements
+
+Sequence:
+Doctype
+html
+head
+title
+body
+    p
+       br
+       h1
+              etc...
+
+DOM Function:
+          <h1 id="amma">This is gopi</h1>
+
+          getElementByID()
+          getElementByClass()
+          getElementByTag()
+          Inner.HTML();
+          Inner.Text();
+=========================================================================================================
+Example for getElementByID() :
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for getElementById</h1>
+    <p id="my">This is a paragraph with an ID.</p>
+    <script>
+ 
+        var paragraph = document.getElementById("my");
+
+        paragraph.style.color = "red";
+ 
+    </script>
+</body>
+</html>
+============================================================================================================
+Example for getElementByClassName() :
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for getElementByClassName</h1>
+    <p class="myparagraph">This is a paragraph with a class.</p>
+    <p class="myparagraph">This ia another paragraph with the same class.</p>
+    <script>
+        var paragraph = document.getElementsByClassName("myparagraph");
+
+        paragraph[0].style.color = "green";
+        paragraph[1].style.color = "blue";
+     </script>
+</body>
+</html>
+=================================================================================================================
+
+Events in Java Script:
+----------------------------
+Event is nothing but an action triggered on a web page
+
+Ex:giving user name, password or click on submit button.
+
+Types of events in java script:
+------------------------------------------
+1.mouse events
+2.keyboard events
+3.Form events
+4.Window events.
+------------------------------------------
+1)Different Types in Mouse Events:
+
+1.onclick or oneclick
+2.ondblclick
+3.onmouseover
+4.onmouseout
+5.onmouseup
+6.onmousedown
+
+Example for Mouse Events:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for Mouse Events</h1>
+    <button onclick="foo()">Click me</button> &nbsp;&nbsp;
+    <button ondblclick="fun()">Double Click me</button> &nbsp;&nbsp;
+    <button onmouseover="over()">Hover me</button> &nbsp;&nbsp;
+    <button onmouseout="out()">Move out</button> &nbsp;&nbsp;
+    <button onmouseup="up()">Move up</button> &nbsp;&nbsp;
+    <button onmousedown="down()">Move down</button> &nbsp;&nbsp;
+    <script>
+        function foo(){
+            alert("Button clicked!");
+        }
+        function fun(){
+            alert("Button double clicked!");
+        }
+        function over(){
+            alert("Mouse over the button!");
+        }
+        function out(){
+            alert("Mouse out the button!");
+        }
+        function up(){
+            alert("Mouse button released!");
+        }
+        function down(){
+            alert("Mouse button pressed!");
+        }
+    </script>
+</body>
+</html>
+========================================================================================
+2) Keyboard Events:
+
+1.keyup
+2.onkeydown
+3.onkeypress
+
+Example for Keyboard Events:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for Keyboard Events</h1>
+    <input type="text" id="myInput" placeholder="Type something...">
+    <script>
+        var input = document.getElementById("myInput");
+
+        input.addEventListener("keydown", function(event){
+            alert("Key Down: " + event.key);
+        });
+
+        input.addEventListener("keyup", function(event){
+            alert("Key Up: " + event.key);
+        });
+
+         input.addEventListener("keypress", function(event){
+            alert("Key Press: " + event.key);
+        });
+
+    </script>
+</body>
+</html>
+==========================================================================================
+3) Form Events:
+
+These events occur when users interact with HTML forms.
+
+Event                                Description
+
+Onsubmit                             When a form is submitted
+onchange                             When an input value changes and is committed
+oninput                              Whenever the input value changes
+onfocus                              When an input gets focus
+onblur                               When an input loses focus
+--------------------------------------------------------------------------------------------
+4) Window Events:
+
+These events occur when browser window or webpage activities happen.
+
+Event                                Description
+
+onload                               When the page finishes loading
+onresize                             When the browser window is resized
+onscroll                             when the page is scrolled
+onunload                             when the document is being unloaded
+--------------------------------------------------------------------------------------------
+*Event Listeners:
+
+Ebents listeners are used to listen the events which is triggered by keyboard or mouse or form etc.
+
+Addeventlisteners();
+Removeeventlisteners();......SetTimeout();...1000,2000.
+=====================================================================================================
+What is synchronous Communication?
+               one user interacts with one Database.
+
+What is Async Communication?
+               one Database, accessed by multiple users.
+
+Need of Promise in java script?
+            Async communication in JavaScript is implemented by using
+                 1. promise
+                 2. Callback function
+======================================================================================================
+
+Callback Functions:
+
+What is function: Block of statements are used to perform a task.
+
+function foo(){
+        console.log("thinnava");
+}
+main()
+{
+foo();
+}
+-------------------------------------------------------------------------
+function add(x, y){
+           return x+y;
+}
+add(10, 20);
+function gopi(x, y);
+
+function Sandeep(gopi(),33);
+============================================================================
+Promise: is an object is used to implement async communication with help of functions
+1.async();
+2.Await();
+
+Every promise is having 3 states:
+
+Resolve or successes
+2. Reject or failure
+3. Waiting
+
+let pr=new promise(resolve, reject)=>{
+resolve(`"this is successes`):
+}
+
+let pr=new Promise(resolve, reject)=>{
+reject(`"this is failure`);
+}
+==============================================================================
+Example for synchronous communication:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for synchronous communication</h1>
+    <script>
+        console.log("one");
+        console.log("two");
+        console.log("three");
+        console.log("four");
+    </script>
+</body>
+</html>
+-------------------------------------------------------------------------------
+Example for asynchronous communication:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for asynchronous communication</h1>
+    <script>
+       setTimeout(() => {
+           console.log("Hello World");
+       }, 2000);
+       console.log("This is printed immediately");
+       setTimeout(() => {
+           console.log("This is printed after 1 second");
+       }, 5000);
+    </script>
+</body>
+</html>
+-------------------------------------------------------------------------------
+Example for promises with async and await:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for promises with async and await</h1>
+    <script>
+       function fetchData(){
+        return new Promise((resolve, reject) => {
+            setTimeout(() => {
+                const data = { message: "Data fetched succesfully"};
+                resolve(data);
+            }, 2000);
+        });
+    }
+
+    async function getData() {
+        try{
+            console.log("Fetching data...");
+            const result = await fetchData();
+            console.log(result.message);
+        } catch (error) {
+            console.error("Error fetching data:", error);
+        }
+ 
+    }
+    </script>
+</body>
+</html>
+------------------------------------------------------------------------------

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for Mouse Events</h1>
+    <button onclick="foo()">Click me</button> &nbsp;&nbsp;
+    <button ondblclick="fun()">Double Click me</button> &nbsp;&nbsp;
+    <button onmouseover="over()">Hover me</button> &nbsp;&nbsp;
+    <button onmouseout="out()">Move out</button> &nbsp;&nbsp;
+    <button onmouseup="up()">Move up</button> &nbsp;&nbsp;
+    <button onmousedown="down()">Move down</button> &nbsp;&nbsp;
+    <script>
+        function foo(){
+            alert("Button clicked!");
+        }
+        function fun(){
+            alert("Button double clicked!");
+        }
+        function over(){
+            alert("Mouse over the button!");
+        }
+        function out(){
+            alert("Mouse out the button!");
+        }
+        function up(){
+            alert("Mouse button released!");
+        }
+        function down(){
+            alert("Mouse button pressed!");
+        }
+    </script>
+</body>
+</html>
